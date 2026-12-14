@@ -5,11 +5,13 @@ Co działa:
 - Opóźnienia na M3 Pro zmierzone metodą pointer chasing jak w W2: L1 ok. 1,7 ns, L2 ok. 5 ns, SLC od ok. 13 ns (16 MB) do ok. 50 ns (32 MB), RAM ok. 80-110 ns.
 - Plik parametrów dla M3 Pro (parametry_mac.json): rozmiary z sysctl dla rdzenia P (wykryj_parametry.py domyślnie bierze rdzeń E: 64 KiB / 4 MiB, poprawione na 128 KiB / 16 MiB), drogi z przewodnika Apple, opóźnienia z pomiaru; symulator ma jedną długość linii, przyjęliśmy 64 B (L1).
 - Pomiary petle.cpp na M3 Pro: wszystkie 24 (4 warianty × 6 wartości N), mediana z co najmniej 5 powtórzeń. Wybrane wyniki [GFLOPS]:
-  - naiwna i-j-k: N = 500: 2,31, N = 512: 2,12, N = 1000: 2,02, N = 1024: 1,91;
-  - i-k-j: ok. 14,3-14,7 dla wszystkich N;
-  - kafelki 32: N = 500: 13,29, N = 512: 11,16, N = 1000: 13,20, N = 1024: 8,09;
-  - kafelki 64: N = 500: 18,65, N = 512: 12,09, N = 1000: 17,40, N = 1024: 9,70.
-  Konflikt przy N = 512 i 1024 widać wyraźnie w kafelkach (spadek o 16-44 %), w pętli naiwnej tylko o 5-8 %.
+  - naiwna i-j-k: N = 500: 2,33, N = 512: 2,23, N = 1000: 2,04, N = 1024: 1,80;
+  - i-k-j: ok. 14,4-14,9 dla wszystkich N;
+  - kafelki 32: N = 500: 13,45, N = 512: 10,99, N = 1000: 13,02, N = 1024: 8,30;
+  - kafelki 64: N = 500: 18,62, N = 512: 11,47, N = 1000: 17,19, N = 1024: 10,18.
+  Konflikt przy N = 512 i 1024 widać wyraźnie w kafelkach (spadek o 18-41 %), w pętli naiwnej tylko o 4-12 %.
+- Pomiar opóźnień powtórzony skryptem razem z pomiarami: czas dostępu ok. 1,6 ns aż do 128 KB i skok dopiero przy 256 KB, L2 do ok. 16 MB. To granice cache rdzenia P (na rdzeniu E skoki byłyby przy 64 KB i 4 MB), więc pomiary szły na rdzeniu P.
+- Skrypt komendy.sh wykonuje cały zestaw pomiarów jednym poleceniem na macOS i Linuksie (ta sama kolejność, te same N i warianty), żeby wyniki z obu laptopów były porównywalne.
 - Materiały startowe w repozytorium, środowisko gotowe.
 
 Co nie działa / jest w trakcie:

@@ -1,0 +1,28 @@
+Apple M3 Pro | rdzeni: 12
+cache (z systemu): L1 = 128 KB, L2 = 16384 KB
+krok [liczb]  krok [B]  ns / odczyt   uwaga
+           1         8         0.66   co liczba
+           2        16         0.67   
+           4        32         0.66   
+           8        64         0.70   co 64 B = co paczkę (linię)
+          16       128         2.13   
+          32       256         2.44   
+          64       512         3.02   
+         128      1024         3.32   
+         256      2048         3.38   
+         512      4096         3.47   co 4 KB = co stronę pamięci
+  rozmiar  ns / skok    taktów (przy 4 GHz)   poziom wg rozmiaru
+     4 KB        1.7                      7   L1
+    16 KB        1.6                      6   L1
+    32 KB        1.6                      6   L1
+    64 KB        1.6                      6   L1
+   128 KB        1.6                      7   L1
+   256 KB        4.6                     18   L2
+   512 KB        5.8                     23   L2
+  1024 KB        6.4                     25   L2
+  2048 KB        6.6                     26   L2
+  4096 KB        8.0                     32   L2
+  8192 KB       13.2                     53   L2
+ 16384 KB       11.9                     48   L2
+ 32768 KB       46.6                    186   DRAM
+ 65536 KB       78.1                    312   DRAM

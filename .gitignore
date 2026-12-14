@@ -1,1 +1,4 @@
 src/petle
+.venv/
+__pycache__/
+src/W2_pokaz.png
