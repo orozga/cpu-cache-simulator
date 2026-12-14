@@ -1,0 +1,13 @@
+{
+  "procesor": "Intel Core i5-7300U (laptop z pokazów W2) - PRZYKŁAD, wpisz swój procesor",
+  "linia_B": 64,
+  "poziomy": [
+    {"nazwa": "L1", "rozmiar_B": 32768, "drog": 8},
+    {"nazwa": "L2", "rozmiar_B": 262144, "drog": 4}
+  ],
+  "pominiete_poziomy": [
+    {"nazwa": "L3", "rozmiar_B": 3145728, "drog": 12}
+  ],
+  "opoznienia_ns": {"L1": 1.5, "L2": 3.5, "pamiec": 75.0},
+  "zrodla": "rozmiary i drogi: detekcja z W2 (26.10); opóźnienia: pomiar W2_pokaz.py (zbiór roboczy), 26.10, zasilacz, tryb Najlepsza wydajność"
+}
