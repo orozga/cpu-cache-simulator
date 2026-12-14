@@ -1,0 +1,11 @@
+{
+  "procesor": "Apple M3 Pro (P-core, Performance)",
+  "linia_B": 64,
+  "poziomy": [
+    {"nazwa": "L1", "rozmiar_B": 131072, "drog": 8},
+    {"nazwa": "L2", "rozmiar_B": 16777216, "drog": 16}
+  ],
+  "pominiete_poziomy": [],
+  "opoznienia_ns": {"L1": 1.7, "L2": 5.0, "pamiec": 80.0},
+  "zrodla": "rozmiary: sysctl hw.perflevel0.l1dcachesize / l2cachesize (rdzeń P; wykryj_parametry.py bierze ogólne hw.l1dcachesize = rdzeń E); drogi i linia: Apple Silicon CPU Optimization Guide 5.0, Table 5.24 (L1D 8-way, 64 B) i 5.29 (L2 16-way, 128 B); symulator ma jedną długość linii, przyjęto 64 B (L1), w L2 to uproszczenie; opóźnienia: pomiar W2_pokaz.py (pointer chasing, zbiór roboczy), RAM 80-110 ns, przyjęto 80; dla N = 1000/1024 dane (~24 MB) mieszczą się w L2 + SLC (~35-40 ns), model tego nie widzi"
+}
