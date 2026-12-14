@@ -1,0 +1,13 @@
+{
+  "procesor": "13th Gen Intel(R) Core(TM) i5-1335U (P-core, cpu0)",
+  "linia_B": 64,
+  "poziomy": [
+    {"nazwa": "L1", "rozmiar_B": 49152, "drog": 12},
+    {"nazwa": "L2", "rozmiar_B": 1310720, "drog": 10}
+  ],
+  "pominiete_poziomy": [
+    {"nazwa": "L3", "rozmiar_B": 12582912, "drog": 12}
+  ],
+  "opoznienia_ns": {"L1": 3.0, "L2": 7.6, "pamiec": 133.0},
+  "zrodla": "rozmiary, drogi i linia: /sys/devices/system/cpu/cpu0/cache (wykryj_parametry.py --cpu 0, P-core z /sys/devices/cpu_core/cpus = 0-3); opóźnienia: pomiar W2_pokaz.py (pointer chasing, taskset -c 0): L1 2.3-3.0 ns (przyjęto 3.0), L2 7.2-8.1 ns (przyjęto 7.6), L3 12 MiB pominięte w modelu (2-4 MB: 30-36 ns), DRAM 130-142 ns (przyjęto 133.0)"
+}

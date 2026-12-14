@@ -1,0 +1,28 @@
+13th Gen Intel(R) Core(TM) i5-1335U | rdzeni: 12
+cache (z systemu): L1 = 48 KB, L2 = 1280 KB, L3 = 12288 KB
+krok [liczb]  krok [B]  ns / odczyt   uwaga
+           1         8         0.79   co liczba
+           2        16         1.30   
+           4        32         3.11   
+           8        64         2.86   co 64 B = co paczkę (linię)
+          16       128         5.36   
+          32       256        10.00   
+          64       512         9.18   
+         128      1024        10.74   
+         256      2048        13.69   
+         512      4096        20.62   co 4 KB = co stronę pamięci
+  rozmiar  ns / skok    taktów (przy 4 GHz)   poziom wg rozmiaru
+     4 KB        2.3                      9   L1
+    16 KB        3.0                     12   L1
+    32 KB        3.0                     12   L1
+    64 KB        3.1                     13   L2
+   128 KB        5.6                     22   L2
+   256 KB        7.2                     29   L2
+   512 KB        7.6                     30   L2
+  1024 KB        8.1                     32   L2
+  2048 KB       30.1                    120   L3
+  4096 KB       35.6                    142   L3
+  8192 KB       88.8                    355   L3
+ 16384 KB      130.2                    521   DRAM
+ 32768 KB      141.6                    566   DRAM
+ 65536 KB      132.9                    531   DRAM

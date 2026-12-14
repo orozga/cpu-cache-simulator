@@ -5,7 +5,7 @@
 - polityka zastępowania i inclusive/exclusive: nieudokumentowane
 - L2 indeksowane fizycznie → symulator może zawyżać konflikty w L2
 - strona 4 KiB, SIMD AVX2 (4 double)
-- latencje: do zmierzenia
+- latencje (W2_pokaz.py, taskset -c 0): L1 ≈ 2,3–3,0 ns (przyjęto 3,0), L2 ≈ 7,2–8,1 ns (przyjęto 7,6), L3 (12 MiB, 2–4 MB) ≈ 30–36 ns, RAM ≈ 130–142 ns (przyjęto 133)
 
 ## Apple M3 Pro (P-core)
 - write-back + write-allocate
